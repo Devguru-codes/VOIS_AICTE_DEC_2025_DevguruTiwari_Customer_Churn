@@ -1,4 +1,4 @@
-# 📊 Customer Churn Prediction
+# 📊 Customer Churn Prediction For Virtual Internship
 
 ## 📝 Project Overview
 Customer churn refers to customers discontinuing a company’s service. This project focuses on building a **machine learning–based churn prediction system** that helps businesses identify customers who are likely to leave, enabling proactive retention strategies.
